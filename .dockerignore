@@ -1,0 +1,21 @@
+# web/.dockerignore
+# Excludes files that should not be in the Docker build context
+
+# Node modules (installed during build)
+node_modules/
+.npm
+
+# Build output
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Git
+.git/
+.gitignore
+README.md
